@@ -1,0 +1,24 @@
+# Node
+node_modules/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Build folders
+dist/
+build/
+
+# ML model
+*.pkl
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
